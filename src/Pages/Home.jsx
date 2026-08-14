@@ -36,7 +36,7 @@ const Home = () => {
       <div className='flex-1 overflow-hidden pt-14'>
         <CatogroyBar/>
         {/* main videos component */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 p-4 ml-56">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 p-4 md:ml-56">
           {
             videos.map((video)=>(
               <Link to={`/video/${video.id}`} key={video.id}>

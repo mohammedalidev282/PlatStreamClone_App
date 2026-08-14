@@ -1,51 +1,70 @@
 import React from "react";
-// import logo2 from "../assets/amigose.png";
 
-function Video({thumbnail,duration,name,channel,views,uploadTime,description,logo}){
-  //thumbinailUrl create
-  
+function Video({
+  thumbnail,
+  duration,
+  name,
+  channel,
+  views,
+  uploadTime,
+  description,
+  logo,
+}) {
+  // Thumbnail URL
   const thumbnailUrl = `https://i.ytimg.com/vi/${thumbnail}/hqdefault.jpg`;
-  return(
-    <div className="w-full">
-      {/*thmbnail*/}
-      <div className="relative overflow-hidden rounded-xl">
-        <img src={thumbnailUrl}
-        alt={name}
-        className="w-full aspect-video object-cover">
-        </img>
-        {/* durtation*/}
-        <span className="absolute bottom-2 right-2 bg-black  text-sm px-1.5 text-white py-1 rounded ">
+
+  return (
+    <div className="w-full min-w-0">
+
+      {/* Thumbnail */}
+      <div className="relative overflow-hidden rounded-lg sm:rounded-xl">
+        <img
+          src={thumbnailUrl}
+          alt={name}
+          className="w-full aspect-video object-cover"
+        />
+
+        {/* Duration */}
+        <span className="absolute bottom-1.5 right-1.5 sm:bottom-2 sm:right-2 bg-black text-xs sm:text-sm px-1.5 py-0.5 sm:py-1 text-white rounded">
           {duration}
         </span>
       </div>
-      {/* details*/}
-      <div className="flex gap-3 mt-2">
-        {/* channel logo*/}
-        <div className=" w-9 h-9 bg-gray-100 rounded-full  flex items-center justify-center flex-shrink-0">
-          <img src={logo} className="w-full rounded-full"></img>
+
+      {/* Details */}
+      <div className="flex gap-2 sm:gap-3 mt-2">
+
+        {/* Channel Logo */}
+        <div className="w-8 h-8 sm:w-9 sm:h-9 bg-gray-100 rounded-full flex items-center justify-center flex-shrink-0 overflow-hidden">
+          <img
+            src={logo}
+            alt={channel}
+            className="w-full h-full object-cover rounded-full"
+          />
         </div>
-        {/* right side content*/}
-        <div className="min-w-0">
-          {/* description*/}
-          <h3 className="text-gray-800 font-bold line-clamp-2">
+
+        {/* Right Side Content */}
+        <div className="min-w-0 flex-1">
+
+          {/* Description / Title */}
+          <h3 className="text-gray-800 text-sm sm:text-base font-bold line-clamp-2 leading-5 sm:leading-6">
             {description}
           </h3>
-          <p className="text-gray-400 text-sm mt-1">
+
+          {/* Channel */}
+          <p className="text-gray-400 text-xs sm:text-sm mt-1 truncate">
             {channel}
           </p>
-          <p>
+
+          {/* Views + Upload Time */}
+          <p className="text-gray-500 text-xs sm:text-sm mt-1">
             {views} views. {uploadTime}
           </p>
+
         </div>
-
-        
-
       </div>
 
     </div>
-  )
-
-
-
+  );
 }
-export default Video
+
+export default Video;

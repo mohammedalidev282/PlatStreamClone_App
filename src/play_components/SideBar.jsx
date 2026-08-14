@@ -2,12 +2,12 @@ import React, { useState } from 'react'
 import { sidebarItems } from '../static/data.jsx'
 import "../App.css"
 
-const SideBar = () => {
-  //state
-  const[active,setActive]=useState("Home");
+//state
+  const SideBar = () => {
+     const[active,setActive]=useState("Home");
   return (
-
-    <div className=' yt-scrollbar  w-56  bg-yt-black h-[calc(100vh-56px)]  fixed top-14 left-0 text-yt-white p-3 overflow-y-scroll'>
+    //resopnsiveness add
+    <div className='hidden md:block yt-scrollbar  w-56  bg-yt-black h-[calc(100vh-56px)]  fixed top-14 left-0 text-yt-white p-3 overflow-y-scroll'>
       {/* top 1 side bar items */}
       <div className='mb-4'>
         {
