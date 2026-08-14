@@ -1,0 +1,25 @@
+/* youtube side nav bar custom scroll bar*/
+.yt-scrollbar::-webkit-scrollbar{
+  width:10px;
+}
+.yt-scrollbar::-webkit-scrollbar-thumb{
+  background:  transparent;
+  border-radius:10px;
+}
+.yt-scrollbar::-webkit-scrollbar-thumb:hover{
+  background: #272727;;
+}
+.yt-scrollbar::-webkit-scrollbar-track{
+  background:transparent;
+  
+}
+
+/* Youtube catogry bar items custom scroll bar*/
+.noscrollbar::-webkit-scrollbar{
+  display:none;
+}
+.noscrollbar{
+  -ms-overflow-style:none;
+  scrollbar-width:none;
+}
+
