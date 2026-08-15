@@ -6,7 +6,7 @@ import { FaRegBell } from "react-icons/fa";
 import {Link} from "react-router-dom";
 import logo from "../assets/yt-logo-2.png";
 
-function NavBar({user,handleLogin,handleLogut}){
+function NavBar({user,handleGoogleLogin,handleLogut}){
   return(
     <div className="bg-yt-black h-14 flex items-center px-2 sm:px-4 md:pr-5 justify-between fixed w-full z-10">
       {/* hamburger menu + youtube logo*/}
@@ -77,7 +77,7 @@ function NavBar({user,handleLogin,handleLogut}){
                 <button onClick={handleLogut} className="hidden sm:block bg-yt-red py-1 px-3 md:px-4 text-white rounded-md cursor-pointer text-sm">Logut</button>
               </div>
               ):(
-                <button onClick={handleLogin}
+                <button onClick={handleGoogleLogin}
                 className="bg-yt-red py-1 px-2 sm:px-3 md:px-4 text-yt-white rounded-md cursor-pointer text-xs sm:text-sm">Sign in</button>
               )
             }
